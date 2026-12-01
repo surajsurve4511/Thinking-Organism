@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use Thinking Organism in your research, decision-theoretic AI agents, or software, please cite it using the metadata below."
+title: "Thinking Organism: Decision-Theoretic Business Agent with Shannon/VaR/CVaR/Kelly Math and Durable PGlite Workflow Kernel"
+version: 0.1.0
+date-released: 2026-12-01
+authors:
+  - family-names: "Surve"
+    given-names: "Suraj Prakash"
+    alias: "surajsurve4511"
+repository-code: "https://github.com/surajsurve4511/Thinking-Organism"
+url: "https://github.com/surajsurve4511/Thinking-Organism"
+license: "AGPL-3.0-or-later"
+keywords:
+  - decision-theory
+  - ai-agents
+  - hermes-agent
+  - durable-workflows
+  - kelly-criterion
+  - value-at-risk
+  - cvar
+  - shannon-entropy
+  - pglite

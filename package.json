@@ -1,0 +1,58 @@
+{
+  "name": "thinking-organism",
+  "version": "0.1.0",
+  "description": "Autonomous lead intelligence engine — discovers, diagnoses, and engages",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "oracle": "node src/oracle/index.js",
+    "oracle:dry": "node src/oracle/index.js --dry-run",
+    "oracle:once": "node src/oracle/index.js --once",
+    "researcher": "node src/researcher/index.js",
+    "researcher:dry": "node src/researcher/index.js --dry-run",
+    "strategist": "node src/strategist/index.js",
+    "strategist:dry": "node src/strategist/index.js --dry-run",
+    "sniper": "node src/sniper/index.js",
+    "sniper:dry": "node src/sniper/index.js --dry-run",
+    "controller": "node src/state-controller/index.js",
+    "controller:once": "node src/state-controller/index.js --once",
+    "controller:dry": "node src/state-controller/index.js --dry-run",
+    "evolve": "node src/evolution/index.js",
+    "evolve:dry": "node src/evolution/index.js --dry-run",
+    "evolve:angle": "node src/evolution/index.js --pillar ANGLE",
+    "evolve:signal": "node src/evolution/index.js --pillar SIGNAL",
+    "evolve:timing": "node src/evolution/index.js --pillar TIMING",
+    "evolve:quality": "node src/evolution/index.js --pillar QUALITY",
+    "morphic": "node bin/morphic.js",
+    "morphic:ui": "node bin/morphic.js ui",
+    "morphic:run": "node bin/morphic.js run",
+    "morphic:tools": "node bin/morphic.js tools",
+    "morphic:security": "node bin/morphic.js security",
+    "morphic:db": "node bin/morphic.js db status",
+    "agent": "node bin/agent.js",
+    "start": "node src/dashboard/server.js",
+    "test": "node --test tests/*.test.js",
+    "test:browser": "node tests/browser.mjs",
+    "chat": "node bin/hermes.js",
+    "hermes:setup": "python3 integrations/hermes/setup.py"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.5.10",
+    "@google/generative-ai": "^0.24.1",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@supabase/supabase-js": "^2.49.0",
+    "axios": "^1.7.0",
+    "cheerio": "^1.2.0",
+    "dotenv": "^16.4.0",
+    "nodemailer": "^10.2.1",
+    "openai": "^7.38.0",
+    "proper-lockfile": "^4.1.2",
+    "zod": "^4.6.7"
+  },
+  "private": true,
+  "devDependencies": {
+    "@playwright/test": "^1.64.1"
+  }
+}

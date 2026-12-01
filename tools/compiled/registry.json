@@ -1,0 +1,37 @@
+{
+  "extract_lead_sentiment_and_pain": {
+    "name": "extract_lead_sentiment_and_pain",
+    "description": "Extract sentiment score (-1.0 to 1.0) and pain category (FOOD_COLD, DELIVERY_DELAY, SERVICE_RUDE, PRICE_HIGH, NONE) from customer reviews.",
+    "compiledAt": "2026-10-18T14:13:03.831Z",
+    "examplesCount": 4,
+    "attempts": 1
+  },
+  "secure_url_cleaner": {
+    "name": "secure_url_cleaner",
+    "description": "Normalize website URLs: strip trailing slashes, enforce https protocol, handle messy inputs.",
+    "compiledAt": "2026-10-19T12:48:37.438Z",
+    "examplesCount": 3,
+    "attempts": 1
+  },
+  "diagnose_lead_signal": {
+    "name": "diagnose_lead_signal",
+    "description": "Extract qualification score (0-100), pain category, and lead viability from customer feedback.",
+    "compiledAt": "2026-10-19T12:52:17.772Z",
+    "examplesCount": 3,
+    "attempts": 1
+  },
+  "classify_attack_angle": {
+    "name": "classify_attack_angle",
+    "description": "Map pain category strings to high-converting psychological outreach angles.",
+    "compiledAt": "2026-10-19T12:52:45.005Z",
+    "examplesCount": 3,
+    "attempts": 1
+  },
+  "generate_outreach_pitch": {
+    "name": "generate_outreach_pitch",
+    "description": "Generate hyper-personalized, non-spammy WhatsApp and Email pitch drafts for business leads based on name, angle, and pain points.",
+    "compiledAt": "2026-10-19T13:01:37.298Z",
+    "examplesCount": 2,
+    "attempts": 3
+  }
+}
